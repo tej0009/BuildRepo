@@ -46,19 +46,19 @@ A document is open to revision while it is a draft and changes only through conf
 •	Updated: documents may only be updated with approval of the PM, and all updates shall be reviewed prior to becoming a new controlled version. 
 
 ## Additional deliverables breakdown
-•	WBS: Work Breakdown Structure – organization of project tasking
+•	**WBS:** Work Breakdown Structure – organization of project tasking
 
-•	ConOps: Concept of Operations – operational plan for deployed ChargerSat
+•	**ConOps:** Concept of Operations – operational plan for deployed ChargerSat
 
-•	ICD(s): Interface Control Document(s) – specifications dictated by the launch, bus, and payload key stakeholder
+• **ICD(s):** Interface Control Document(s) – specifications dictated by the launch, bus, and payload key stakeholder
 
-•	Integration Plan: pathway for joining payload needs with bus capabilities
+•	**Integration Plan:** pathway for joining payload needs with bus capabilities
 
-•	Test Plan: pathway for testing hardware, software, etc. before launch
+•	**Test Plan:** pathway for testing hardware, software, etc. before launch
 
-•	Engineering Process Review: key takeaways, changes made, and general feedback or commentary within ten days after ChargerSat handed off to launch provider
+•	**Engineering Process Review:** key takeaways, changes made, and general feedback or commentary within ten days after ChargerSat handed off to launch provider
 
-•	End of Mission Review: key takeaways, changes made, and general feedback or commentary within ten days after ChargerSat is deployed
+•	**End of Mission Review:** key takeaways, changes made, and general feedback or commentary within ten days after ChargerSat is deployed
 
 -NASA's Phase A, Phase B, etc., NASA standards (NPR 7120.5F, NPR7123.1D, NPR 8705.4B, NPR 7150.2D, MPR 7120.1, MPR 7123.1D) vs ChargerSat terms crosswalk
 
