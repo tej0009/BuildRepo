@@ -22,7 +22,8 @@ Five control documents govern the program, and each is first issued as a draft a
 Each review is expected to present the deliverables below, in consort with the design maturation.
 |Checkpoint	|Theme	|Phase	|Key deliverables |
 |---|---|---|---|
-|MCR	|Confirm objectives and feasibility of mission	|Define	|•	SEMP: Draft SRR	Systems requirements only with minimal design considerations established	Define	•	SEMP: Controlled •	Requirements and Development Plan: Draft •	Risk Management Plan: Draft •	Safety and Security Plan: Draft •	Proposed WBS •	Measures of Performance and proposed Technical Objectives •	Proposed ConOps|
+|MCR	|Confirm objectives and feasibility of mission	|Define	|•	SEMP: Draft 
+|SRR	|Systems requirements only with minimal design considerations established	|Define	|•	SEMP: Controlled •	Requirements and Development Plan: Draft •	Risk Management Plan: Draft •	Safety and Security Plan: Draft •	Proposed WBS •	Measures of Performance and proposed Technical Objectives •	Proposed ConOps|
 |PDR	|Begin to establish design through analysis of alternatives and requirements traceability	|Develop	|•	Requirements and Development Plan: Controlled •	Risk Management Plan: Controlled •	Safety and Security Plan: Controlled •	Operations Plan: Draft •	WBS update •	ICD(s) review |
 |CDR	|Refine design according to interface control and integration needs	|Develop	|•	Operations Plan: Controlled •	ICD(s) compliance update •	Integration Plan review |
 |SIR	|Final considerations before assembly |Deliver	|•	Review of procedures, location and personnel •	Test Plan review |
